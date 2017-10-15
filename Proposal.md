@@ -39,42 +39,54 @@ I have no idea what the hell this one is supposed to be
 #### 1. Design setup
 
 **Assignee** - Jason
+
 **Tests**
 No tests for this section, only peer discussion
+
 **Risks**
 
 #### 2. Identify objects in still images
 
 **Assignee** - 
+
 **Tests**
   Create several different images of the setup with:
   - different number of cups
   - different lighting conditions 
   Objects must be outlined properly in the output images.
+
 **Risks**
 
 #### 4. Identify objects in video feed or video files
 
 **Assignee** - 
+
 **Tests**
+
 **Risks**
 
 #### 5. Track objects
 
 **Assignee** - 
+
 **Tests**
+
 **Risks**
 
 #### 6. Track objects with simple obstruction
 
 **Assignee** - 
+
 **Tests**
+
 **Risks**
 
 #### 7. Track a specific target throughout a video session
 
 **Assignee** - 
+
 **Tests**
+
 **Risks**
 
 ### References 
