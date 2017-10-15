@@ -31,6 +31,11 @@ We're going to assume:
 ### Methodology
 I have no idea what the hell this one is supposed to be
 
+We will be using [b]C#[/b] to complete this project.
+1. We already set up a base project replicating the Python and C++ examples provided with the OpenCV Starter Kit on LEA
+2. Using the Xamarin IDE
+3. [[[Link to examples/tutorials for tracking etc. that we plan to try implementing in C# next]]]
+
 ### Approaches
 1. Webcam object tracking
 2. Microsoft Kinect object tracking
