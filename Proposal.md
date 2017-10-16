@@ -23,14 +23,17 @@ Data source is video feed from a webcam or Microsoft Kinetc?
 For our project implementation, testing, and demonstrations, we will assume the following about our set-up:
 
 1. Consistent Lighting
-  - Brightness
-  - Color
+   - Brightness
+   - Color
+
 2. Constant Objects
-  - 3 Identical Cups
-  - No other objects expected to enter the scene 
+   - 3 Identical Cups
+   - No other objects expected to enter the scene 
+
 3. Minimal Obstruction
-  - We expect nothing big to come between the camera and the game set up
-  - Handling and Moving of the cups to be done with minimal interference by hands
+   - We expect nothing big to come between the camera and the game set up
+   - Handling and Moving of the cups to be done with minimal interference by hands
+
 4. Consistent Camera Distance
 5. Objects (Cups) Never Picked Up or Rotated
 
