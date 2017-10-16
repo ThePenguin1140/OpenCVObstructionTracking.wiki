@@ -96,10 +96,11 @@ One possible solution we have thought of is as follows:
 Post processing task to separate the cups from the background
 
 **Tests**
-- ?
+- Manual inspection and discussion
+- Object detection results
 
 **Risks**
-- ?
+- Minimum OpenCV HSV Color space prevents optimal filter creation
 
 #### 4. Identify objects in still images
 
