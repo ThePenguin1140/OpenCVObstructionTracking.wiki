@@ -2,8 +2,8 @@
 
 ### Student
 
-- Jason Wuertz - 3563490 UNB
-- Jawad Refai - 3569383 UNB
+[3563490 UNB] Jason Wuertz
+[3569383 UNB] Jawad Refai
 
 ## Introduction
 
@@ -26,10 +26,10 @@ We're going to assume:
   b. color
 2. constant objects (cups)
 3. minor obstruction (cup size, don't cover them all with your body and expect it to work)
-4. constant distance
+4. constant camera distance
+5. objects (cups) are never picked up or rotated.
 
 ### Methodology
-I have no idea what the hell this one is supposed to be
 
 We will be using **C#** to complete this project.
 1. We already set up a base project replicating the Python and C++ examples provided with the OpenCV Starter Kit on LEA
