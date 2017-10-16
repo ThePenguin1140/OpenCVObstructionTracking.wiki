@@ -37,10 +37,6 @@ For our project implementation, testing, and demonstrations, we will assume the 
 4. Consistent Camera Distance
 5. Objects (Cups) Never Picked Up or Rotated
 
-### Approaches
-1. Webcam object tracking
-2. Microsoft Kinect object tracking
-
 ### Methodology
 
 We will be using **C#** to complete this project.
