@@ -34,7 +34,7 @@ For our project implementation, testing, and demonstrations, we will assume the 
    - We expect nothing big to come between the camera and the game set up
    - Handling and Moving of the cups to be done with minimal interference by hands
 
-4. Consistent Camera Distance
+4. Consistent Camera Distance and Elevation
 5. Objects (Cups) Never Picked Up or Rotated
 
 ### Methodology
@@ -51,29 +51,80 @@ One possible solution we have thought of is as follows:
 3. When obstruction occurs mark which cup has disappeared.
 4. When occlusion is over match the height of the emerging cup to the list of numbers and thus find it's label.  
 
-### Process
-#### 1. Design setup
+### Tasks
+#### 1. Scene Setup
 
 **Assignee** - Jason
 
+**Description**
+Physically set up the scene for the cups game.
+- We need 3 identical brightly colored cups (Preferably Red)
+- Flat environment with a plain high contrast background (Preferably Green)
+- Lighting the scene minimizing shadows and glare
+
 **Tests**
-No tests for this section, only peer discussion
+Using our intended video capture device (Laptop Camera), check the final output when placed in front of the scene.
+- All cups must be clearly visible
+- There should be enough space between the camera and background for cups to move freely
 
 **Risks**
+If the scene is not set up correctly, the image produced may be too difficult to analyze.
+- Materials of the objects/background could be too reflective
+- Unwanted shadows could make shape extraction harder
 
-#### 2. Identify objects in still images
+#### 2. C# Project + OpenCV Setup
+
+**Assignee** - Jawad
+
+**Description**
+We need to set up a working C# project and successfully connect it with OpenCV
+- At the very least we should have a simple video steam video using the library
+
+**Tests**
+Replicate the Python/C++ examples provided
+- One window with drawn shapes
+- One window with camera view and an image overlay
+
+**Risks**
+The examples provided are written in a different language,
+The C# implementation of OpenCV is written differently and as such translating example code may not be easy
+
+#### 3. HSV Color Space Filtering
+**Assignee** - Jason
+
+**Description**
+Post processing task to separate the cups from the background
+
+**Tests**
+  ?
+
+**Risks**
+  ?
+
+#### 4. Identify objects in still images
+
+**Assignee** - Jawad
+
+**Descriptions**
+Using Shape Detection or similar to detect and label the cups
+
+**Tests**
+Run the code on an image taken from a video of the cups scene detailed earlier
+- We would expect a correct count depending no how many cups are on screen
+
+**Risks**
+- Since the cups are not a simple geometric shape, we may have trouble adapting Shape Detection examples to work optimally.
+- Hands coming into frame may cause issues.
+
+#### 5. Identify objects in video feed or video files
 
 **Assignee** - 
 
 **Tests**
-  Create several different images of the setup with:
-  - different number of cups
-  - different lighting conditions 
-  Objects must be outlined properly in the output images.
 
 **Risks**
 
-#### 4. Identify objects in video feed or video files
+#### 6. Track objects
 
 **Assignee** - 
 
@@ -81,7 +132,7 @@ No tests for this section, only peer discussion
 
 **Risks**
 
-#### 5. Track objects
+#### 7. Track objects with simple obstruction
 
 **Assignee** - 
 
@@ -89,15 +140,7 @@ No tests for this section, only peer discussion
 
 **Risks**
 
-#### 6. Track objects with simple obstruction
-
-**Assignee** - 
-
-**Tests**
-
-**Risks**
-
-#### 7. Track a specific target throughout a video session
+#### 8. Track a specific target throughout a video session
 
 **Assignee** - 
 
