@@ -126,35 +126,63 @@ Post processing task to separate the cups from the background
 
 #### 5. Identify objects in video feed or video files
 
-**Assignee** - 
+**Assignee** - TBA
+
+**Descriptions**
+- Once we've established object extraction from the previous task, we will need to have it happen constantly and accurately on every frame of a video feed.
 
 **Tests**
+- Run the code using direct video feed from the camera in front of the scene
+- Move the cups around to see if the object count remains the same
+- Move one or more cups out of the frame to see if the count changes as planned
 
 **Risks**
+- Limited knowledge of the OpenCV library could lead to an imperfect implementation
 
 #### 6. Track objects
 
-**Assignee** - 
+**Assignee** - TBA
+
+**Descriptions**
+- By this point we should have successfully detected objects in the scene
+- Now we need to label them and track their movements
 
 **Tests**
+- Display a label on each cup in the scene
+- Move the cups around and the label should move with them
 
 **Risks**
+- None
 
 #### 7. Track objects with simple obstruction
 
-**Assignee** - 
+**Assignee** - TBA
+
+**Descriptions**
+- The same as task 6, but we should see accurate re-labeling when cups go in and out of view
 
 **Tests**
+- Move the cups in and out of frame
+- Move the cups behind each other
 
 **Risks**
+- None
 
 #### 8. Track a specific target throughout a video session
 
-**Assignee** - 
+**Assignee** - TBA
+
+**Descriptions**
+- Now we will attempt to track *one* cup accurate during an session
+- This cup will have the ball under it
+- If this is successful, we will have the ball holding cup labeled correctly at the end
 
 **Tests**
+- Assign one cup to be the one with the ball
+- Move cups around and in the end compare the labels with actual ball position
 
 **Risks**
+- Cups may be relabeled incorrectly if more than one go out of frame
 
 ### References 
 
