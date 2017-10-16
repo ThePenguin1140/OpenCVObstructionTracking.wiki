@@ -51,6 +51,10 @@ One possible solution we have thought of is as follows:
 3. When obstruction occurs mark which cup has disappeared.
 4. When occlusion is over match the height of the emerging cup to the list of numbers and thus find it's label.  
 
+Another solution would instead calculate depth based on the difference between the bottom of the cups as shown here:
+![Alternate depth calculation](https://user-images.githubusercontent.com/3164989/31312377-8ddb77de-ab97-11e7-973a-fb1376c7441e.png)
+![Reference image for alternate depth calculation](https://user-images.githubusercontent.com/3164989/31312367-678fc878-ab97-11e7-9efc-78a7619f8e93.png)
+
 ### Tasks
 #### 1. Scene Setup
 
