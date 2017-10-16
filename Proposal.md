@@ -57,18 +57,18 @@ One possible solution we have thought of is as follows:
 **Assignee** - Jason
 
 **Description**
-Physically set up the scene for the cups game.
+- Physically set up the scene for the cups game.
 - We need 3 identical brightly colored cups (Preferably Red)
 - Flat environment with a plain high contrast background (Preferably Green)
 - Lighting the scene minimizing shadows and glare
 
 **Tests**
-Using our intended video capture device (Laptop Camera), check the final output when placed in front of the scene.
+- Using our intended video capture device (Laptop Camera), check the final output when placed in front of the scene.
 - All cups must be clearly visible
 - There should be enough space between the camera and background for cups to move freely
 
 **Risks**
-If the scene is not set up correctly, the image produced may be too difficult to analyze.
+- If the scene is not set up correctly, the image produced may be too difficult to analyze.
 - Materials of the objects/background could be too reflective
 - Unwanted shadows could make shape extraction harder
 
@@ -77,17 +77,17 @@ If the scene is not set up correctly, the image produced may be too difficult to
 **Assignee** - Jawad
 
 **Description**
-We need to set up a working C# project and successfully connect it with OpenCV
+- We need to set up a working C# project and successfully connect it with OpenCV
 - At the very least we should have a simple video steam video using the library
 
 **Tests**
-Replicate the Python/C++ examples provided
+- Replicate the Python/C++ examples provided
 - One window with drawn shapes
 - One window with camera view and an image overlay
 
 **Risks**
-The examples provided are written in a different language,
-The C# implementation of OpenCV is written differently and as such translating example code may not be easy
+- The examples provided are written in a different language,
+- The C# implementation of OpenCV is written differently and as such translating example code may not be easy
 
 #### 3. HSV Color Space Filtering
 **Assignee** - Jason
@@ -96,20 +96,20 @@ The C# implementation of OpenCV is written differently and as such translating e
 Post processing task to separate the cups from the background
 
 **Tests**
-  ?
+- ?
 
 **Risks**
-  ?
+- ?
 
 #### 4. Identify objects in still images
 
 **Assignee** - Jawad
 
 **Descriptions**
-Using Shape Detection or similar to detect and label the cups
+- Using Shape Detection or similar to detect and label the cups
 
 **Tests**
-Run the code on an image taken from a video of the cups scene detailed earlier
+- Run the code on an image taken from a video of the cups scene detailed earlier
 - We would expect a correct count depending no how many cups are on screen
 
 **Risks**
