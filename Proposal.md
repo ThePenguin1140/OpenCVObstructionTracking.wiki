@@ -15,8 +15,9 @@ Creating a program that can play and solve the cup game [1]. This will require i
 
 ### Data
 
-I'm assuming by data he means 'data source'.
-Data source is video feed from a webcam or Microsoft Kinetc? 
+Our data source will be a live video feed from a webcam or similar.
+Figure 1. shows an example image that we would expect to process.
+![Figure 1](https://imgur.com/a/R8Xt4)
 
 ### Assumptions and Prerequisites
 
