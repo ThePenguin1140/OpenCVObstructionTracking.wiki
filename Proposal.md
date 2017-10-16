@@ -34,6 +34,9 @@ For our project implementation, testing, and demonstrations, we will assume the 
 4. Consistent Camera Distance
 5. Objects (Cups) Never Picked Up or Rotated
 
+### Approaches
+1. Webcam object tracking
+2. Microsoft Kinect object tracking
 
 ### Methodology
 
@@ -42,9 +45,12 @@ We will be using **C#** to complete this project.
 2. Using the Xamarin IDE
 3. Official [tutorials and examples](http://www.emgu.com/wiki/index.php/Tutorial#C.23) will help us implement what we need step by step such as [Shape Detection](http://www.emgu.com/wiki/index.php/Shape_(Triangle,_Rectangle,_Circle,_Line)_Detection_in_CSharp), etc.
 
-### Approaches
-1. Webcam object tracking
-2. Microsoft Kinect object tracking
+One possible solution we have thought of is as follows:
+1. Measure the height of every cup and sort them into an ordered list (if they are the same size then order does not matter).
+2. Apply arbitrary labels to the items in the array ( e.g. cups A, B and C)
+2. Continue to measure the height of cups, when two cups switch positions in the array then update the labels. 
+3. When obstruction occurs mark which cup has disappeared.
+4. When occlusion is over match the height of the emerging cup to the list of numbers and thus find it's label.  
 
 ### Process
 #### 1. Design setup
