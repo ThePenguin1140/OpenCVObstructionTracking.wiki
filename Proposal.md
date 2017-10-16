@@ -152,7 +152,8 @@ Post processing task to separate the cups from the background
 - Move the cups around and the label should move with them
 
 **Risks**
-- None
+- Inconsistent lighting or other environmental changes could prevent accurate tracking.
+- Lack of unique features in the objects could prevent accurate tracking. 
 
 #### 7. Track objects with simple obstruction
 
@@ -166,7 +167,8 @@ Post processing task to separate the cups from the background
 - Move the cups behind each other
 
 **Risks**
-- None
+- If simple tracking does not work this will not either. 
+- Possible inaccuracies could prevent us from using either methods suggested above which will require more brainstorming.
 
 #### 8. Track a specific target throughout a video session
 
@@ -183,6 +185,4 @@ Post processing task to separate the cups from the background
 
 **Risks**
 - Cups may be relabeled incorrectly if more than one go out of frame
-
-### References 
 
