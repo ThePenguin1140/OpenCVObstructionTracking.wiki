@@ -60,6 +60,9 @@ Another solution would instead calculate depth based on the difference between t
 
 **Assignee** - Jason
 
+Resulting setup requires 1 light, 1 green filter, 3 cups, 1 box or similar.
+Currently we have green sheet taped to the inside of a box in which the cups will be. The green sheet is also used to cover a LED aquarium lamp in order to apply a slight green hue to the scene. This helps in creating a uniform background and increasing the contrast between the red cups and the green background. The camera and light must be perpendicular to the box and on the same vertical axis. 
+
 **Description**
 - Physically set up the scene for the cups game.
 - We need 3 identical brightly colored cups (Preferably Red)
