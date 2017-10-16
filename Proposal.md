@@ -2,8 +2,8 @@
 
 ### Student
 
-[3563490 UNB] Jason Wuertz
-[3569383 UNB] Jawad Refai
+- [3563490 UNB] Jason Wuertz
+- [3569383 UNB] Jawad Refai
 
 ## Introduction
 
@@ -20,14 +20,20 @@ Data source is video feed from a webcam or Microsoft Kinetc?
 
 ### Assumptions and Prerequisites
 
-We're going to assume:
-1. constant lighting
-  a. brightness
-  b. color
-2. constant objects (cups)
-3. minor obstruction (cup size, don't cover them all with your body and expect it to work)
-4. constant camera distance
-5. objects (cups) are never picked up or rotated.
+For our project implementation, testing, and demonstrations, we will assume the following about our set-up:
+
+1. Consistent Lighting
+  - Brightness
+  - Color
+2. Constant Objects
+  - 3 Identical Cups
+  - No other objects expected to enter the scene 
+3. Minimal Obstruction
+  - We expect nothing big to come between the camera and the game set up
+  - Handling and Moving of the cups to be done with minimal interference by hands
+4. Consistent Camera Distance
+5. Objects (Cups) Never Picked Up or Rotated
+
 
 ### Methodology
 
